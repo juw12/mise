@@ -98,6 +98,8 @@ p { margin: 0; }
 .mode-go { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--accent); white-space: nowrap; }
 .title-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .meta { font: 12.5px/1.6 var(--mono); color: var(--muted); margin-top: 22px; letter-spacing: .04em; text-transform: uppercase; }
+.support { font: 12.5px/1.6 var(--mono); color: var(--muted); margin-top: 10px; }
+.support a { color: inherit; text-decoration: underline; }
 .title-art canvas { width: 100%; height: auto; display: block; }
 
 /* ---------- page head ---------- */
